@@ -72,21 +72,6 @@ hobbies: ["Coding", "Building Products", "Exploring New Technologies"]
 ---
 
 <div align="center">
- <h2>🚀 Featured Projects</h2>
-</div>
-
-<div align="center">
-
-[![PrepForge](https://github-readme-stats.vercel.app/api/pin/?username=narendra-avula&repo=prepforge-academic&theme=tokyonight)](https://github.com/narendra-avula/prepforge-academic)
-[![Portfolio](https://github-readme-stats.vercel.app/api/pin/?username=narendra-avula&repo=narendra-portfolio&theme=tokyonight)](https://github.com/narendra-avula/narendra-portfolio)
-[![ML Learning Journey](https://github-readme-stats.vercel.app/api/pin/?username=narendra-avula&repo=ml-ai-learning-journey&theme=tokyonight)](https://github.com/narendra-avula/ml-ai-learning-journey)
-[![Pullwise](https://github-readme-stats.vercel.app/api/pin/?username=narendra-avula&repo=pullwise&theme=tokyonight)](https://github.com/narendra-avula/pullwise)
-
-</div>
-
----
-
-<div align="center">
  <h2>📊 GitHub Statistics</h2>
 </div>
 
